@@ -127,3 +127,150 @@ function filterPrice(el, range) {
     card.style.display = show ? '' : 'none';
   });
 }
+// Store search results globally so navigateToProduct can access them
+window.currentSearchResults = [];
+
+// Wait for the HTML to fully load before attaching events
+document.addEventListener('DOMContentLoaded', function() {
+  
+  // 1. Handle Search Input
+  const searchInput = document.getElementById('searchInput');
+  if (searchInput) {
+    searchInput.addEventListener('input', function(e) {
+      const query = e.target.value.trim().toLowerCase();
+      const resultsContainer = document.getElementById('searchResults');
+      
+      if (query.length < 2) {
+        if(resultsContainer) resultsContainer.innerHTML = '';
+        window.currentSearchResults = [];
+        return;
+      }
+      
+      // Get all product cards from the DOM
+      const allCards = document.querySelectorAll('.pcard');
+      window.currentSearchResults = [];
+      
+      allCards.forEach(card => {
+        const nameEl = card.querySelector('.pcard-name');
+        const includesEl = card.querySelector('.pcard-includes');
+        const sectionBlock = card.closest('.section-block');
+        const sectionNameEl = sectionBlock ? sectionBlock.querySelector('.sec-name') : null;
+        
+        const name = nameEl ? nameEl.textContent.trim() : '';
+        const includes = includesEl ? includesEl.textContent.trim() : '';
+        const category = sectionNameEl ? sectionNameEl.textContent.trim() : (card.dataset.cat || 'Package');
+        
+        // Check if query matches name, included items, or category
+        if (name.toLowerCase().includes(query) || 
+            includes.toLowerCase().includes(query) || 
+            category.toLowerCase().includes(query)) {
+          
+          window.currentSearchResults.push({
+            element: card,
+            title: name,
+            category: category
+          });
+        }
+      });
+      
+      if (window.currentSearchResults.length > 0) {
+        const displayResults = window.currentSearchResults.slice(0, 8);
+        
+        if(resultsContainer) {
+          resultsContainer.innerHTML = displayResults.map((item, idx) => `
+            <div class="search-result-item" onclick="navigateToProduct(${idx})">
+              <div class="search-result-title">${highlightMatch(item.title, e.target.value.trim())}</div>
+              <div class="search-result-category">${item.category}</div>
+            </div>
+          `).join('');
+        }
+      } else {
+        if(resultsContainer) {
+          resultsContainer.innerHTML = `
+            <div style="padding: 24px 0; color: var(--stone); text-align: center;">
+              No results found for "${e.target.value.trim()}"
+            </div>
+          `;
+        }
+      }
+    });
+  }
+
+  // 2. Close search on Escape key
+  document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+      const overlay = document.getElementById('searchOverlay');
+      if (overlay && overlay.classList.contains('active')) {
+        window.toggleSearch();
+      }
+    }
+  });
+
+});
+
+// Highlight matching text in results
+function highlightMatch(text, query) {
+  if (!query) return text;
+  const regex = new RegExp(`(${query})`, 'gi');
+  return text.replace(regex, '<strong style="color: var(--terracotta);">$1</strong>');
+}
+
+// Navigate to the selected product
+function navigateToProduct(index) {
+  if (window.currentSearchResults[index] && window.currentSearchResults[index].element) {
+    const targetElement = window.currentSearchResults[index].element;
+    
+    // Grab elements safely
+    const overlay = document.getElementById('searchOverlay');
+    const input = document.getElementById('searchInput');
+    const results = document.getElementById('searchResults');
+
+    // Close search overlay
+    if(overlay) overlay.classList.remove('active');
+    document.body.style.overflow = '';
+    
+    // Clear search state safely (Prevents "Cannot set properties of null" errors)
+    if(input) input.value = '';
+    if(results) results.innerHTML = '';
+    window.currentSearchResults = [];
+    
+    // Scroll to the product after a short delay for the overlay to close
+    setTimeout(() => {
+      targetElement.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      
+      // Add a temporary highlight effect
+      targetElement.classList.add('search-highlight');
+      setTimeout(() => {
+        targetElement.classList.remove('search-highlight');
+      }, 2500);
+    }, 300);
+  }
+}
+
+// Make toggleSearch globally accessible
+window.toggleSearch = function() {
+  const overlay = document.getElementById('searchOverlay');
+  const input = document.getElementById('searchInput');
+  const results = document.getElementById('searchResults');
+  
+  if (!overlay) return;
+  
+  overlay.classList.toggle('active');
+  
+  if (overlay.classList.contains('active')) {
+    setTimeout(() => { if(input) input.focus(); }, 100);
+    document.body.style.overflow = 'hidden';
+  } else {
+    document.body.style.overflow = '';
+    if (input) input.value = '';
+    if (results) results.innerHTML = '';
+    window.currentSearchResults = [];
+  }
+};
+
+// Also make closeSearchOnOverlay global
+window.closeSearchOnOverlay = function(event) {
+  if (event.target === document.getElementById('searchOverlay')) {
+    window.toggleSearch();
+  }
+};

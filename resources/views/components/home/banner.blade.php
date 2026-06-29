@@ -14,8 +14,9 @@
   </div>
   <div class="hero-visual">
     <div class="hero-big-text">
-      <img src="{{url ('assets/img/ballon.png')}}" alt="" style="width: 600px;">
-    </div>
+   
+    <img src="{{url ('assets/img/ballon.png')}}" alt="Balloon decoration">
+  </div>
     <div class="hero-card-float c1 reveal">
       <div class="hcf-num">500<span style="font-size:1.2rem;color:var(--terracotta)">+</span></div>
       <div class="hcf-label"><span class="hcf-dot"></span>Celebrations Done</div>
