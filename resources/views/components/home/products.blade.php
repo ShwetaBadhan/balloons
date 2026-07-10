@@ -2639,7 +2639,7 @@
               <li>Baby Foil Balloons</li>
             </ul>
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹14,000</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -2961,7 +2961,7 @@
               <li>Baby Foil Balloons</li>
             </ul>
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹6,000</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -2984,7 +2984,7 @@
               <li>Baby Foil Balloons</li>
             </ul>
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹5,500</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
