@@ -45,14 +45,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Colorful Balloon Room Decoration for Birthday</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Art & Craft</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch</li>
               <li>Happy Birthday Foil &amp; Age Number</li>
               <li>Two Curtain &amp; Name Letter Foil</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,100</div>
+              <div class="pcard-price">₹3,999</div>
               <button class="pcard-wa" onclick="waProduct('Colorful Balloon Room Decoration')">Book Now</button>
             </div>
           </div>
@@ -67,13 +67,13 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant Pink Balloon Theme Birthday Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Stone Art</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch &amp; Pixel Light</li>
               <li>HBD Foil, Name Letter &amp; 2 Curtains</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,799</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Elegant Pink Balloon Theme Birthday')">Book Now</button>
             </div>
           </div>
@@ -89,13 +89,13 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Stylish Birthday Balloon Decoration in Room</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Bracelet Name Making</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch &amp; Age Number</li>
               <li>Customizable balloon colors</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹1,350</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Stylish Birthday Balloon Decoration')">Book Now</button>
             </div>
           </div>
@@ -110,14 +110,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Purple Theme Balloon Birthday Decor – Elegant &amp; Magical</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Mickey Mouse Bouncy</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch, Fine Net &amp; 2 Curtains</li>
               <li>8 Photos, 3 Big Balloons &amp; 1 4D Balloon</li>
               <li>HBD + Name Letter Foils</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,450</div>
+              <div class="pcard-price">₹5,999</div>
               <button class="pcard-wa" onclick="waProduct('Purple Theme Balloon Birthday Decor')">Book Now</button>
             </div>
           </div>
@@ -127,21 +127,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-5.jpeg') }}" alt="Butterfly Theme Backdrop">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Butterfly Theme Backdrop Birthday')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Premium Butterfly Theme Backdrop Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Glass Pyramid</div>
+            {{-- <ul class="pcard-includes">
               <li>Premium Butterfly Backdrop</li>
               <li>Name letter printing &amp; HBD Neon sign</li>
               <li>Props, Pumpkin, Mushroom</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,900</div>
+              <div class="pcard-price">₹2,999</div>
               <button class="pcard-wa" onclick="waProduct('Butterfly Theme Backdrop Birthday')">Book Now</button>
             </div>
           </div>
@@ -156,12 +156,12 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Happy 6th Month Birthday Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Hoopla Game</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch &amp; Fringe Foil Curtain</li>
               <li>Moon, 4 Star Foil &amp; Baby Foil</li>
               <li>Half-to-one Year Banner Tag</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
               <div class="pcard-price">₹1,499</div>
               <button class="pcard-wa" onclick="waProduct('6th Month Birthday Decoration')">Book Now</button>
@@ -179,13 +179,13 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Minnie Mouse Theme Birthday Decor for Kids</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Mickey Mouse Bouncy</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch &amp; Curtain</li>
               <li>Minnie Mouse Face Foil &amp; Digit Foil</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,250</div>
+              <div class="pcard-price">₹5,999</div>
               <button class="pcard-wa" onclick="waProduct('Minnie Mouse Theme Birthday')">Book Now</button>
             </div>
           </div>
@@ -195,20 +195,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-8.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Bull Ride </div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹12,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -217,20 +217,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-9.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Name Plate Making</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -239,20 +239,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-10.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Cotton Candy & Popcorn Machine Without Cart</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹9,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -261,20 +261,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-11.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Glow Jar Making</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹5,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -283,20 +283,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-12.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sand Art </div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹5,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -305,20 +305,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-13.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Kids in Bubble</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹2,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -327,20 +327,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-14.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Multiple Bouncy</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹12,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -349,20 +349,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-15.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Mega Wire</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹5,499</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -371,20 +371,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-16.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Balloon Modeling Artist</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹2,999</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -393,25 +393,25 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-17.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Mermaid Theme Balloon Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Mermaid Theme Balloon Mesh Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Key Chain</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Mesh Ring &amp; Balloon Arch</li>
               <li>HBD Neon, Age Digit &amp; Pixel Light</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹10,499</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
         </div>
-        <div class="pcard reveal" data-cat="birthday kids ring premium" data-price="10499">
+        {{-- <div class="pcard reveal" data-cat="birthday kids ring premium" data-price="10499">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Activity/Activity-18.jpeg') }}" alt="Mermaid Theme Ring Decor">
             <span class="pbadge premium">Premium</span>
@@ -432,7 +432,7 @@
               <button class="pcard-wa" onclick="waProduct('Mermaid Theme Balloon Ring Decor')">Book Now</button>
             </div>
           </div>
-        </div>
+        </div> --}}
       </div>
     </div>
 
@@ -554,14 +554,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Best Baby Shower Decoration at Home</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Flower Age Square Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Balloon Arch &amp; Fine Net</li>
               <li>Baby Shower Foil &amp; Pixel Lights</li>
               <li>Printed Baby Shower Image</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,800</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Best Baby Shower Decoration at Home')">Book Now</button>
             </div>
           </div>
@@ -571,21 +571,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-2.jpeg') }}" alt="Baby Shower Teddy Ring Decor">
             <span class="pbadge new">Unique</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Baby Shower Teddy Theme Ring Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Baby Shower Teddy Theme Balloon Ring Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Flower Bouquet</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring &amp; a Teddy</li>
               <li>Oh Baby Neon Sign (On Rent)</li>
               <li>LED Light Age Letter</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹4,999</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Baby Shower Teddy Theme Ring Decor')">Book Now</button>
             </div>
           </div>
@@ -594,20 +594,20 @@
         <div class="pcard reveal" data-cat="anniversary ring" data-price="3999">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-3.jpeg') }}" alt="Baby Shower Balloon Ring">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Baby Shower Balloon Ring Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Baby Shower Balloon Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Balloon Bouquet With Helium Gas</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring &amp; Oh Baby Neon</li>
               <li>Customizable balloon colors</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,999</div>
+              <div class="pcard-price">₹5,999</div>
               <button class="pcard-wa" onclick="waProduct('Baby Shower Balloon Ring Decoration')">Book Now</button>
             </div>
           </div>
@@ -617,20 +617,20 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-4.jpeg') }}" alt="Premium Baby Shower Balloon">
             <span class="pbadge premium">Premium</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Premium Baby Shower Balloon Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Premium Baby Shower Balloon Decoration at Home</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Backdrop Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Fully customizable setup</li>
               <li>Collected after event</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,900</div>
+              <div class="pcard-price">₹2,999</div>
               <button class="pcard-wa" onclick="waProduct('Premium Baby Shower Balloon Decoration')">Book Now</button>
             </div>
           </div>
@@ -639,21 +639,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-5.jpeg') }}" alt="Black Sequin Panel Birthday">
             <span class="pbadge premium">Luxury</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Black Sequin Panel Birthday Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Black Sequin Panel Happy Birthday Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Half Arch With Curtain</div>
+            {{-- <ul class="pcard-includes">
               <li>Black Sequin Backdrop 7×4 ft</li>
               <li>Chrome, Latex &amp; 4D Balloons</li>
               <li>Balloon Arch + HBD Neon + Acrylic Cake Table</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,000</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Black Sequin Panel Birthday Decor')">Book Now</button>
             </div>
           </div>
@@ -662,21 +662,21 @@
         <div class="pcard reveal" data-cat="anniversary" data-price="5999">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-6.jpeg') }}" alt="Elegant Black Sequin Birthday">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Elegant Black Sequin Panel Birthday')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant Black Sequin Panel Birthday Home Decor</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Entry Gate Flower Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Gold Sequin Backdrop 7×4 ft</li>
               <li>Chrome + Latex + 4D Balloons</li>
               <li>Balloon Arch &amp; HBD Neon</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹5,999</div>
+              <div class="pcard-price">₹15,999</div>
               <button class="pcard-wa" onclick="waProduct('Elegant Black Sequin Panel Birthday')">Book Now</button>
             </div>
           </div>
@@ -686,21 +686,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-7.jpeg') }}" alt="Rose Gold Sequin Panel">
             <span class="pbadge popular">Trending</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('30th Birthday Rose Gold Sequin Panel')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Glamorous 30th Birthday Rose Gold Sequin Panel</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Flower Ring Setups</div>
+            {{-- <ul class="pcard-includes">
               <li>Rose Gold Sequin Backdrop 7×4 ft</li>
               <li>HBD Neon, Age Foil + Champagne Foil</li>
               <li>Acrylic Cake Table with Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹6,999</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('30th Birthday Rose Gold Sequin Panel')">Book Now</button>
             </div>
           </div>
@@ -710,21 +710,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Anniversary/anniversary-8.jpeg') }}" alt="Gold Sequin Panel 27th Birthday">
             <span class="pbadge premium">Luxury</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('27th Birthday Gold Sequin Panel Decor')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">27th Birthday Gold Sequin Panel Decor – Luxury</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Balloon Bouquet</div>
+            {{-- <ul class="pcard-includes">
               <li>Gold Sequin Backdrop 7×4 ft</li>
               <li>Chrome + 4D Balloons + Arch</li>
               <li>Light Digit Number &amp; HBD Neon</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹8,500</div>
+              <div class="pcard-price">₹1,499</div>
               <button class="pcard-wa" onclick="waProduct('27th Birthday Gold Sequin Panel Decor')">Book Now</button>
             </div>
           </div>
@@ -750,14 +750,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant White &amp; Golden Anniversary Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Balloon Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring &amp; Balloon Arch</li>
               <li>Happy Anniversary Neon</li>
               <li>Digit Number &amp; Cake Table</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹5,499</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('White Golden Anniversary Ring Decoration')">Book Now</button>
             </div>
           </div>
@@ -766,20 +766,20 @@
         <div class="pcard reveal" data-cat="baby-shower" data-price="3499">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-2.jpeg') }}" alt="Red Balloon Ring Birthday">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Red Balloon Ring Birthday Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Red Balloon Theme Birthday Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>2 Balloon Stands, Heart Foil &amp; HBD Neon</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,499</div>
+              <div class="pcard-price">₹2,999</div>
               <button class="pcard-wa" onclick="waProduct('Red Balloon Ring Birthday Decoration')">Book Now</button>
             </div>
           </div>
@@ -789,21 +789,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-3.jpeg') }}" alt="Birthday Balloon Ring Decor">
             <span class="pbadge premium">Luxury</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Birthday Balloon Ring Decor at Home')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Birthday Balloon Ring Decor at Home – Elegant</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Cocomelon Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>Light Age Number + Artificial Flower</li>
               <li>HBD Neon Sign</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Birthday Balloon Ring Decor at Home')">Book Now</button>
             </div>
           </div>
@@ -812,20 +812,20 @@
         <div class="pcard reveal" data-cat="baby-shower" data-price="4800">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-4.jpeg') }}" alt="Blue Theme Balloon Ring Birthday">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Blue Theme Balloon Ring Birthday')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant Blue Theme Balloon Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Naming Ceremony Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>HBD Neon Sign &amp; Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹4,800</div>
+              <div class="pcard-price">₹3,499</div>
               <button class="pcard-wa" onclick="waProduct('Blue Theme Balloon Ring Birthday')">Book Now</button>
             </div>
           </div>
@@ -840,13 +840,13 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Home Balloon Bouquet | Homecoming Surprise</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Warm &amp; cheerful welcome setup</li>
               <li>Beautiful photo &amp; video moments</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,800</div>
+              <div class="pcard-price">₹1,999</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Home Balloon Bouquet')">Book Now</button>
             </div>
           </div>
@@ -855,20 +855,20 @@
         <div class="pcard reveal" data-cat="baby-shower ring" data-price="3999">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-6.jpeg') }}" alt="Welcome Baby Girl Ring Decoration">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Girl Ring Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Girl Ring Balloon Decoration at Home</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Neon Sign &amp; Baby Girl Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,999</div>
+              <div class="pcard-price">₹1,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Girl Ring Decoration')">Book Now</button>
             </div>
           </div>
@@ -884,12 +884,12 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Girl Balloon Bouquet</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Customized Balloon Bouquet</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹1,899</div>
+              <div class="pcard-price">₹2,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Girl Balloon Bouquet')">Book Now</button>
             </div>
           </div>
@@ -899,21 +899,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-8.jpeg') }}" alt="Welcome Baby Boy Teddy Bear Theme">
             <span class="pbadge premium">Adorable</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹2,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -922,21 +922,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-9.jpeg') }}" alt="Welcome Baby Boy Teddy Bear Theme">
             <span class="pbadge premium">Adorable</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹2,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -945,21 +945,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Baby-Shower/baby-10.jpeg') }}" alt="Welcome Baby Boy Teddy Bear Theme">
             <span class="pbadge premium">Adorable</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Welcome Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹2,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -980,21 +980,21 @@
         <div class="pcard reveal" data-cat="birthday-decor" data-price="6500">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-1.jpeg') }}" alt="Gorilla birthday-decor Delhi NCR">
-            <span class="pbadge sale">₹1,000 Off</span>
+            {{-- <span class="pbadge sale">₹1,000 Off</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Gorilla birthday-decor Delhi NCR')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Gorilla birthday-decor for Wedding / Party – Delhi NCR</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel With Age No.</div>
+            {{-- <ul class="pcard-includes">
               <li>Surprise furry entry + dance</li>
               <li>3-hour fun interaction</li>
               <li>Balloon burst, Hide &amp; Seek games</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price"><s>₹7,500</s>₹6,500</div>
+              <div class="pcard-price">₹6,999</div>
               <button class="pcard-wa" onclick="waProduct('Gorilla birthday-decor Delhi NCR')">Book Now</button>
             </div>
           </div>
@@ -1003,21 +1003,21 @@
         <div class="pcard reveal" data-cat="birthday-decor" data-price="6000">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-2.jpeg') }}" alt="Stunt Spiderman Performer">
-            <span class="pbadge popular">Kids Favourite</span>
+            {{-- <span class="pbadge popular">Kids Favourite</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Professional Stunt Spiderman Performer')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Professional Stunt Spiderman Performer</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel</div>
+            {{-- <ul class="pcard-includes">
               <li>Live stunts, flips &amp; action</li>
               <li>Grand Superhero Entry</li>
               <li>Duration: 2.5 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹6,000</div>
+              <div class="pcard-price">₹6,999</div>
               <button class="pcard-wa" onclick="waProduct('Professional Stunt Spiderman Performer')">Book Now</button>
             </div>
           </div>
@@ -1032,14 +1032,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Wolverine Entertainer Character for Birthday Party</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel 8*8</div>
+            {{-- <ul class="pcard-includes">
               <li>Premium realistic costume</li>
               <li>Kid-friendly interaction &amp; stunts</li>
               <li>Duration: 1.5 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹5,000</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Wolverine Entertainer Character')">Book Now</button>
             </div>
           </div>
@@ -1054,14 +1054,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Venom Entertainer Character for Birthday Party</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel 8*8</div>
+            {{-- <ul class="pcard-includes">
               <li>Premium Venom costume</li>
               <li>Stunt performance included</li>
               <li>Duration: 1.5 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹4,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Venom Entertainer Character')">Book Now</button>
             </div>
           </div>
@@ -1077,14 +1077,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel 8*8</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1199,7 +1199,7 @@
             </div>
           </div>
         </div>
-        <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
+        {{-- <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-11.jpeg') }}" alt="Inflatable Olaf Christmas Party">
             <span class="pbadge premium">Special</span>
@@ -1220,25 +1220,25 @@
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
-        </div>
+        </div> --}}
         <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-12.jpeg') }}" alt="Inflatable Olaf Christmas Party">
-            <span class="pbadge premium">Special</span>
+            {{-- <span class="pbadge premium">Special</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Inflatable Olaf Party')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel 8*8</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1253,14 +1253,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Fairy Theme Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹19,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1275,14 +1275,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Fairy Theme Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹19,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1297,14 +1297,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Premium Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹15,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1319,14 +1319,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Butterfly Theme</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹15,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1341,19 +1341,19 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Cocomelon Theme</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹19,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
         </div>
-        <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
+        {{-- <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-18.jpeg') }}" alt="Inflatable Olaf Christmas Party">
             <span class="pbadge premium">Special</span>
@@ -1374,7 +1374,7 @@
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
-        </div>
+        </div> --}}
         <div class="pcard reveal" data-cat="birthday-decor" data-price="7500">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/Birthday-Decor/birthday-19.jpeg') }}" alt="Inflatable Olaf Christmas Party">
@@ -1385,14 +1385,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Mercury LED Name Letter</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1407,14 +1407,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Black & Golden Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹9,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1429,14 +1429,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Ring Decor With Flex</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹6,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1451,14 +1451,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Arch</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹2,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1473,14 +1473,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Arch With Flex</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹6,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1495,14 +1495,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Ring Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹5,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1517,14 +1517,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Ring Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹6,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1539,14 +1539,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Car Theme</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹5,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1561,14 +1561,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Sequence Panel 4*4 With LED U Shape Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹14,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1583,14 +1583,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Ring Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹4,999</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1605,14 +1605,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Inflatable Olaf for Christmas / Special Occasions</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">8*8 Sequence Panel</div>
+            {{-- <ul class="pcard-includes">
               <li>High-quality detailed costume</li>
               <li>Dance &amp; stunt performance</li>
               <li>Duration: 3 Hours</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Inflatable Olaf Party')">Book Now</button>
             </div>
           </div>
@@ -1630,21 +1630,21 @@
         <div class="pcard reveal" data-cat="haldi-mehndi" data-price="5499">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-1.jpeg') }}" alt="White Golden Anniversary Ring">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('White Golden Anniversary Ring Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant White &amp; Golden Anniversary Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Bakcdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring &amp; Balloon Arch</li>
               <li>Happy Anniversary Neon</li>
               <li>Digit Number &amp; Cake Table</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹5,499</div>
+              <div class="pcard-price">₹11,499</div>
               <button class="pcard-wa" onclick="waProduct('White Golden Anniversary Ring Decoration')">Book Now</button>
             </div>
           </div>
@@ -1653,20 +1653,20 @@
         <div class="pcard reveal" data-cat="baby-shower" data-price="3499">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-2.jpeg') }}" alt="Red Balloon Ring Birthday">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Red Balloon Ring Birthday Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Red Balloon Theme Birthday Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>2 Balloon Stands, Heart Foil &amp; HBD Neon</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,499</div>
+              <div class="pcard-price">₹11,499</div>
               <button class="pcard-wa" onclick="waProduct('Red Balloon Ring Birthday Decoration')">Book Now</button>
             </div>
           </div>
@@ -1676,21 +1676,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-3.jpeg') }}" alt="Birthday Balloon Ring Decor">
             <span class="pbadge premium">Luxury</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Birthday Balloon Ring Decor at Home')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Birthday Balloon Ring Decor at Home – Elegant</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>Light Age Number + Artificial Flower</li>
               <li>HBD Neon Sign</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹7,500</div>
+              <div class="pcard-price">₹15,000</div>
               <button class="pcard-wa" onclick="waProduct('Birthday Balloon Ring Decor at Home')">Book Now</button>
             </div>
           </div>
@@ -1699,20 +1699,20 @@
         <div class="pcard reveal" data-cat="haldi-mehndi" data-price="4800">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-4.jpeg') }}" alt="Blue Theme Balloon Ring Birthday">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Blue Theme Balloon Ring Birthday')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Elegant Blue Theme Balloon Ring Decoration</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Circular Ring with Balloon Arch</li>
               <li>HBD Neon Sign &amp; Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹4,800</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Blue Theme Balloon Ring Birthday')">Book Now</button>
             </div>
           </div>
@@ -1727,13 +1727,13 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Home Balloon Bouquet | Homecoming Surprise</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Warm &amp; cheerful welcome setup</li>
               <li>Beautiful photo &amp; video moments</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹2,800</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Home Balloon Bouquet')">Book Now</button>
             </div>
           </div>
@@ -1742,20 +1742,20 @@
         <div class="pcard reveal" data-cat="haldi-mehndi ring" data-price="3999">
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-6.jpeg') }}" alt="Welcome Baby Girl Ring Decoration">
-            <span class="pbadge rent">On Rent</span>
+            {{-- <span class="pbadge rent">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Girl Ring Decoration')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Girl Ring Balloon Decoration at Home</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Neon Sign &amp; Baby Girl Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹3,999</div>
+              <div class="pcard-price">₹8,999</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Girl Ring Decoration')">Book Now</button>
             </div>
           </div>
@@ -1771,12 +1771,12 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Girl Balloon Bouquet</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Shaddi Wala Ghar Decor</div>
+            {{-- <ul class="pcard-includes">
               <li>Customized Balloon Bouquet</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹1,899</div>
+              <div class="pcard-price">₹18,999</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Girl Balloon Bouquet')">Book Now</button>
             </div>
           </div>
@@ -1793,14 +1793,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹10,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1816,14 +1816,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1839,14 +1839,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Bakcdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1862,14 +1862,14 @@
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹12,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1878,21 +1878,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-12.jpeg') }}" alt="Welcome Baby Boy Teddy Bear Theme">
             <span class="pbadge premium">Adorable</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Enrty Gate</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹5,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1901,21 +1901,21 @@
           <div class="pcard-img">
             <img loading="lazy" src="{{ url('assets/img/haldi-mehndi/haldi-13.jpeg') }}" alt="Welcome Baby Boy Teddy Bear Theme">
             <span class="pbadge premium">Adorable</span>
-            <span class="pbadge rent" style="top:36px">On Rent</span>
+            {{-- <span class="pbadge rent" style="top:36px">On Rent</span> --}}
             <div class="pcard-actions">
               <button class="pact-btn" title="Wishlist">♡</button>
               <button class="pact-btn" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')" title="WhatsApp">💬</button>
             </div>
           </div>
           <div class="pcard-body">
-            <div class="pcard-name">Welcome Baby Boy Teddy Bear Theme – Adorable Setup</div>
-            <ul class="pcard-includes">
+            <div class="pcard-name">Haldi Mehndi Backdrop</div>
+            {{-- <ul class="pcard-includes">
               <li>Round Ring with Balloon Arch</li>
               <li>Customizable Printing</li>
               <li>Baby Foil Balloons</li>
-            </ul>
+            </ul> --}}
             <div class="pcard-footer">
-              <div class="pcard-price">₹9,500</div>
+              <div class="pcard-price">₹7,499</div>
               <button class="pcard-wa" onclick="waProduct('Welcome Baby Boy Teddy Bear Theme')">Book Now</button>
             </div>
           </div>
@@ -1926,7 +1926,7 @@
   <!-- BALLOON RING -->
     <div class="section-block reveal" data-cats="home-decor">
       <div class="section-heading">
-        <span class="sec-name">Haldi & Mehndi</span>
+        <span class="sec-name">Home Decor</span>
         <a href="javascript:void(0)" target="_blank" class="sec-link">View All →</a>
       </div>
       <div class="product-grid">
