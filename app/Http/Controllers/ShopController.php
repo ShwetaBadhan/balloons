@@ -13,8 +13,8 @@ class ShopController extends Controller
         $categories = Category::where('status', 'active')
             ->with(['products' => function ($query) {
                 $query->where('status', 'active')
-                      ->orderBy('is_featured', 'desc')
-                      ->orderBy('created_at', 'desc');
+                      ->orderBy('is_featured', 'asc')
+                      ->orderBy('created_at', 'asc');
             }])
             ->get();
 
