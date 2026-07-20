@@ -26,8 +26,8 @@
                     <div class="col-xl-12">
                         <div class="card">
                             <div class="card-body">
-                                <div class="table-responsive">
-                                    <table class="table table-hover align-middle mb-0 datatable">
+                                <div class="table-responsive table-card">
+                                     <table class="table table-nowrap align-middle mb-0">
                                         <thead>
                                             <tr class="text-muted text-uppercase">
                                                 <th>Image</th>
