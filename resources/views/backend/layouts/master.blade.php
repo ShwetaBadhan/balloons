@@ -46,7 +46,7 @@
     <script src="{{ url('libs/node-waves/waves.min.js') }}"></script>
     <script src="{{ url('libs/feather-icons/feather.min.js') }}"></script>
     <script src="{{ url('js/plugins.js') }}"></script>
-
+    <link rel="stylesheet" href="https://cdn.datatables.net/1.13.8/css/dataTables.bootstrap5.min.css">
     <!-- apexcharts -->
     <script src="{{ url('libs/apexcharts/apexcharts.min.js') }}"></script>
 
@@ -64,6 +64,9 @@
     <!-- SweetAlert2 CDN (Add this if not already in your master layout) -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
+    <script src="https://cdn.datatables.net/1.13.8/js/jquery.dataTables.min.js"></script>
+
+    <script src="https://cdn.datatables.net/1.13.8/js/dataTables.bootstrap5.min.js"></script>
     <script>
         // 1. Show Success Message
         @if (session('success'))
@@ -124,6 +127,34 @@
                         formElement.submit();
                     }
                 });
+            });
+        });
+        $(document).ready(function() {
+            $('#productsTable').DataTable({
+                pageLength: 10,
+                lengthMenu: [
+                    [10, 25, 50, 100],
+                    [10, 25, 50, 100]
+                ],
+                ordering: true,
+                searching: true,
+                responsive: true,
+                autoWidth: false,
+                language: {
+                    search: "Search:",
+                    lengthMenu: "Show _MENU_ products",
+                    info: "Showing _START_ to _END_ of _TOTAL_ products",
+                    infoEmpty: "No products available",
+                    zeroRecords: "No matching products found",
+                    paginate: {
+                        previous: "Previous",
+                        next: "Next"
+                    }
+                },
+                columnDefs: [{
+                    orderable: false,
+                    targets: [0, 6] // Image & Action columns
+                }]
             });
         });
     </script>
