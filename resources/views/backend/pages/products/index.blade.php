@@ -27,7 +27,7 @@
                         <div class="card">
                             <div class="card-body">
                                 <div class="table-responsive">
-                                    <table class="table table-hover align-middle mb-0">
+                                    <table class="table table-hover align-middle mb-0 datatable">
                                         <thead>
                                             <tr class="text-muted text-uppercase">
                                                 <th>Image</th>
@@ -92,9 +92,7 @@
                                         </tbody>
                                     </table>
                                 </div>
-                                <div class="mt-3">
-                                    {{ $products->links() }}
-                                </div>
+                                
                             </div>
                         </div>
                     </div>
