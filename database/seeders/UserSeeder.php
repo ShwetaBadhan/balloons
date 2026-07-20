@@ -15,8 +15,13 @@ class UserSeeder extends Seeder
     public function run(): void
     {
         $dummyUsers = [
-            ['name' => 'admin', 'email' => 'admin@gmail.com', 'password' => 'Admin@123', 'mobile' => '309-300-9739', 'status' => 'Active'],
-           
+            [
+                'name' => 'admin', 
+                'email' => 'admin@gmail.com', 
+                'password' => 'Admin@123', // This is the password you want to use
+                'mobile' => '309-300-9739', 
+                'status' => 'Active'
+            ],
         ];
 
         foreach ($dummyUsers as $data) {
@@ -25,7 +30,8 @@ class UserSeeder extends Seeder
                 [
                     'name' => $data['name'],
                     'mobile' => $data['mobile'],
-                    'password' => Hash::make('password'), 
+                    // 👇 FIX: Use $data['password'] instead of hardcoded 'password'
+                    'password' => Hash::make($data['password']), 
                     'status' => $data['status'],
                 ]
             );
