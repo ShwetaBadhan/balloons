@@ -197,12 +197,14 @@
                                         <div class="col-lg-6">
                                             <div class="p-lg-5 p-4">
                                                 <div class="text-center mb-5">
-                                                    <a href="{{ route('dashboard') }}">
-                                                        <span class="logo-lg">
-                                                            <img src="{{ url('images/logo-dummy.png') }}" alt="logo"
-                                                                height="60">
-                                                        </span>
-                                                    </a>
+                                                    <div class="text-center mb-5">
+                                                        <a href="{{ route('dashboard') }}">
+                                                            <span class="logo-lg">
+                                                                <img src="{{ $settings->logo_url }}" alt="logo"
+                                                                    height="60">
+                                                            </span>
+                                                        </a>
+                                                    </div>
                                                 </div>
                                                 <div class="text-center">
                                                     <h5 class="mb-0">Welcome Back !</h5>
@@ -355,144 +357,7 @@
 
     <!-- password-addon init -->
     <script src="{{ url('js/pages/password-addon.init.js') }}"></script>
-    <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
-    <script>
-        // ✅ Store token when CAPTCHA is solved
-        function onCaptchaSuccess(token) {
-            console.log('CAPTCHA Success:', token); // Debug log
-            document.getElementById('cf-turnstile-response').value = token;
-            document.getElementById('loginButton').disabled = false;
-        }
-
-        // ✅ Reset if token expires
-        function onCaptchaExpired() {
-            console.log('CAPTCHA Expired'); // Debug log
-            document.getElementById('cf-turnstile-response').value = '';
-            document.getElementById('loginButton').disabled = true;
-            if (window.turnstile) {
-                turnstile.reset();
-            }
-        }
-
-        // ✅ Handle render error
-        function onCaptchaError() {
-            console.error('CAPTCHA Error'); // Debug log
-        }
-
-        // Password toggle
-        // const togglePassword = document.getElementById("togglePassword");
-        // const password = document.getElementById("password");
-        // const icon = togglePassword.querySelector("i");
-
-        // if (togglePassword && password) {
-        //     togglePassword.addEventListener("click", function() {
-        //         const isPassword = password.type === "password";
-        //         password.type = isPassword ? "text" : "password";
-        //         icon.classList.toggle("bi-eye", !isPassword);
-        //         icon.classList.toggle("bi-eye-slash", isPassword);
-        //     });
-        // }
-
-
-
-        // $('#loginForm').on('submit', function (e) {
-        //     e.preventDefault();
-
-        //     // Remove previous errors
-        //     $('.is-invalid').removeClass('is-invalid');
-        //     $('.invalid-feedback.api-error').remove();
-        //     $('#loginError').addClass('d-none').html('');
-
-        //     let btn = $('#loginBtn');
-        //     let originalText = btn.html();
-
-        //     btn.prop('disabled', true)
-        //         .html('<span class="spinner-border spinner-border-sm"></span> Logging in...');
-
-        //     $.ajax({
-        //         url: "{{ config('services.api.base_url') }}", // Your API route
-        //         type: "POST",
-        //         data: {
-        //             username: $('#username').val(),
-        //             password: $('#password-input').val(),
-        //             cf_turnstile_response: $('#cf-turnstile-response').val()
-        //         },
-        //         headers: {
-        //             "Accept": "application/json"
-        //         },
-
-        //         success: function (response) {
-
-        //             // Store token
-        //             localStorage.setItem('token', response.token);
-
-        //             // Store user
-        //             localStorage.setItem('user', JSON.stringify(response.user));
-
-        //             toastr.success(response.message);
-
-        //             setTimeout(function () {
-        //                 window.location.href = "{{ route('dashboard') }}";
-        //             }, 800);
-        //         },
-
-        //         error: function (xhr) {
-
-        //             if (xhr.status === 422) {
-
-        //                 let errors = xhr.responseJSON.errors;
-
-        //                 $.each(errors, function (key, value) {
-
-        //                     let input;
-
-        //                     if (key === 'password') {
-        //                         input = $('[name="password"]');
-        //                     } else if (key === 'cf_turnstile_response') {
-        //                         $('#loginError')
-        //                             .removeClass('d-none')
-        //                             .html(value[0]);
-        //                         return;
-        //                     } else {
-        //                         input = $('[name="' + key + '"]');
-        //                     }
-
-        //                     input.addClass('is-invalid');
-
-        //                     input.after(
-        //                         '<div class="invalid-feedback api-error">' +
-        //                         value[0] +
-        //                         '</div>'
-        //                     );
-        //                 });
-
-        //             } else if (xhr.status === 401) {
-
-        //                 $('#loginError')
-        //                     .removeClass('d-none')
-        //                     .html(xhr.responseJSON.message);
-
-        //             } else {
-
-        //                 $('#loginError')
-        //                     .removeClass('d-none')
-        //                     .html('Something went wrong. Please try again.');
-        //             }
-
-        //             // Reset Turnstile
-        //             if (typeof turnstile !== 'undefined') {
-        //                 turnstile.reset();
-        //             }
-        //         },
-
-        //         complete: function () {
-        //             btn.prop('disabled', false).html(originalText);
-        //         }
-
-        //     });
-        // });
-    </script>
 
 </body>
 

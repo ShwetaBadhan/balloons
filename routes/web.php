@@ -7,6 +7,10 @@ use App\Http\Controllers\Admin\ProductController;
 use App\Http\Controllers\ShopController;
 use App\Http\Controllers\LoginController;
 use App\Http\Controllers\DashboardController;
+use App\Http\Controllers\PostController;
+use App\Http\Controllers\HomeController;
+use App\Http\Controllers\SettingsController;
+
 
 // Frontend Routes
 Route::get('/', [ShopController::class, 'index'])->name('home');
@@ -19,6 +23,10 @@ Route::post('/logout', [LoginController::class, 'logout'])->name('logout');
 Route::get('/register', function () {
     return view('backend.pages.register');
 })->name('register');
+
+
+Route::get('/blogs', [ShopController::class, 'blogs'])->name('blogs');
+Route::get('/blog-details/{post:url}', [ShopController::class, 'show'])->name('blog-details');
 
 // Protected Routes (Require Authentication)
 Route::middleware(['auth'])->group(function () {
@@ -42,3 +50,12 @@ Route::get('/admin-panel', function () {
 })->name('admin-panel');
 
 Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+
+Route::resource('posts', PostController::class);
+
+
+
+Route::middleware('auth')->group(function () {
+    Route::get('/settings', [SettingsController::class, 'edit'])->name('settings.edit');
+    Route::post('/settings', [SettingsController::class, 'update'])->name('settings.update');
+});

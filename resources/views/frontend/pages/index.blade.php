@@ -12,6 +12,7 @@
 @include('frontend.components.home.gallery')
 @include('frontend.components.home.testimonials')
 @include('frontend.components.home.customize')
+@include('frontend.components.blogs')
 @include('frontend.components.home.contact')
 @include('frontend.components.home.cta')
 

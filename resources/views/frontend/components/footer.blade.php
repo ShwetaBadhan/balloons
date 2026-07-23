@@ -60,7 +60,7 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <div class="footer-copy">© 2025 Balloon. All rights reserved. Celebration design, Delhi NCR.</div>
+    <div class="footer-copy">© <?php date('Y')?> Balloon | Developed by The Boss Media</div>
     <div class="footer-legal">
       <a href="#">Privacy Policy</a>
       <a href="#">Terms of Service</a>

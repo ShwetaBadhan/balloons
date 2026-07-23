@@ -10,7 +10,7 @@
     <meta name="csrf-token" content="{{ csrf_token() }}">
 
     <!-- App favicon -->
-    <link rel="shortcut icon" href="{{ url('images/favicon.ico') }}">
+   <link rel="icon" type="image/x-icon" href="{{ $settings->favicon_url }}">
 
     <!-- plugin css -->
     <link href="{{ url('libs/jsvectormap/jsvectormap.min.css') }}" rel="stylesheet" type="text/css" />

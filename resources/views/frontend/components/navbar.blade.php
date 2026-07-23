@@ -1,6 +1,8 @@
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">Balloon<span></span></a>
+  <a href="#" class="nav-logo">
+  
+ <img src="{{ $settings->logo_url ?? asset('images/logo-dummy.png') }}" alt="" height="22" /></a>
   
   <ul class="nav-links">
     <li><a href="#services">Packages</a></li>
