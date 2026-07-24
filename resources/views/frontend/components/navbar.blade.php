@@ -1,15 +1,15 @@
 <!-- NAV -->
 <nav>
-  <a href="#" class="nav-logo">
+  <a href="{{ route('home') }}" class="nav-logo">
   
- <img src="{{ $settings->logo_url ?? asset('images/logo-dummy.png') }}" alt="" height="22" /></a>
+ <img src="{{ $settings->logo_url ?? asset('images/logo-dummy.png') }}" alt="" height="60" /></a>
   
   <ul class="nav-links">
-    <li><a href="#services">Packages</a></li>
-    <li><a href="#shop">Shop</a></li>
-    <li><a href="#gallery">Gallery</a></li>
-    <li><a href="#customize">Customize</a></li>
-    <li><a href="#contact">Contact</a></li>
+    <li><a href="{{ route('home') }}#services">Packages</a></li>
+    <li><a href="{{ route('home') }}#shop">Shop</a></li>
+    <li><a href="{{ route('home') }}#gallery">Gallery</a></li>
+    <li><a href="{{ route('home') }}#customize">Customize</a></li>
+    <li><a href="{{ route('home') }}#contact">Contact</a></li>
   </ul>
 
 <!-- Mobile Search Button -->

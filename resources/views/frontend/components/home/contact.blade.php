@@ -11,7 +11,7 @@
         <li><span class="ic">⭐</span>4.9 stars across 200+ Google reviews</li>
       </ul>
       <a href="tel:+919999999999" class="btn-ghost" style="font-size:.82rem">
-        📞 +91 98765 43210 →
+        📞 +91 {{ $settings->phone ?? '#' }} →
       </a>
     </div>
     <div class="wa-card reveal">
@@ -30,7 +30,7 @@
         <button class="wac-chip" onclick="waGo('Corporate Event')">🏢 Corporate</button>
         <button class="wac-chip" onclick="waGo('Surprise Setup')">🎁 Surprise</button>
       </div>
-      <a href="https://wa.me/919999999999?text=Hi!%20I%20want%20to%20book%20a%20balloon%20decoration" target="_blank" class="wac-cta">
+      <a href="https://wa.me/{{ $settings->phone ?? '#' }}?text=Hi!%20I%20want%20to%20book%20a%20balloon%20decoration" target="_blank" class="wac-cta">
         Continue on WhatsApp →
       </a>
     </div>

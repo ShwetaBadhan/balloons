@@ -77,12 +77,7 @@
                                     </table>
                                 </div>
 
-                                <!-- Pagination (if using paginate() in controller) -->
-                                @if (method_exists($posts, 'links'))
-                                    <div class="mt-3">
-                                        {{ $posts->links() }}
-                                    </div>
-                                @endif
+                               
                             </div>
                         </div>
                     </div>

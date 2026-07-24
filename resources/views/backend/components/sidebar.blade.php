@@ -42,6 +42,12 @@
                       <i class="ri-more-fill"></i>
                       <span data-key="t-pages">Pages</span>
                   </li>
+                   <li class="nav-item">
+                      <a class="nav-link menu-link" href="{{ route('bookings.index') }}">
+                          <i class="las la-house-damage"></i>
+                          <span data-key="t-dashboard">Booking Leads</span>
+                      </a>
+                  </li>
 
                   <li class="nav-item">
                       <a class="nav-link menu-link" href="#sidebarInvoiceManagement" data-bs-toggle="collapse"

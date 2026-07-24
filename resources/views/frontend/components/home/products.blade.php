@@ -68,7 +68,7 @@
 
                                 <div class="pcard-footer">
                                     <div class="pcard-price">₹{{ number_format($product->price, 0) }}</div>
-                                    <button class="pcard-wa" onclick="waProduct('{{ addslashes($product->name) }}')">Book Now</button>
+                                    <button class="pcard-wa" onclick="openPop('Quick Book','₹1,999+')">Book Now</button>
                                 </div>
                             </div>
                         </div>
