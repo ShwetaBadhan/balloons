@@ -33,27 +33,30 @@ class ShopController extends Controller
         return view('frontend.pages.index', compact('categories', 'totalProducts', 'latestPosts'));
     }
 
-     public function blogs()
+    public function blogs()
     {
-        
-        $allPosts = Post::where('status', 'active')
-                        ->latest()->get(); 
-        return view('frontend.pages.blogs', compact('allPosts')); 
        
+        $categories = Category::where('status', 'active')->get();
+        
+        
+        $allPosts = Post::where('status', 'active')->latest()->get(); 
+        
+       
+        return view('frontend.pages.blogs', compact('categories', 'allPosts')); 
     }
     public function show(Post $post)
     {
-        
         abort_if($post->status !== 'active', 404);
 
-      
         $recentPosts = Post::where('status', 'active')
                            ->where('id', '!=', $post->id)
                            ->latest()
-                           
                            ->get();
 
-        // Pass the data to the view
-        return view('frontend.pages.blog-details', compact('post', 'recentPosts'));
+        
+        $categories = Category::where('status', 'active')->get();
+
+       
+        return view('frontend.pages.blog-details', compact('post', 'recentPosts', 'categories'));
     }
 }
