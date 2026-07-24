@@ -6,7 +6,7 @@
     <p class="hero-sub">From bare walls to breathtaking setups in under 30 minutes. Balloon artistry, ambient lighting, and styling for every occasion.</p>
     <div class="hero-actions">
       <a href="#services" class="btn-primary">Explore Packages</a>
-      <a href="https://wa.me/919999999999" target="_blank" class="btn-ghost">
+      <a href="https://wa.me/91{{ $settings->phone }}" target="_blank" class="btn-ghost">
         WhatsApp Us
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>

@@ -68,7 +68,7 @@ document.getElementById('pop').addEventListener('click',function(e){ if(e.target
 function selPkg(el){ document.querySelectorAll('.pop-opt').forEach(p=>p.classList.remove('sel')); el.classList.add('sel'); }
 
 // WA
-function waGo(type){ window.open('https://wa.me/919999999999?text=Hi!%20I%20want%20to%20book%20a%20'+encodeURIComponent(type)+'%20decoration%20in%20Delhi%20NCR','_blank'); }
+function waGo(type){ window.open('https://wa.me/917678527322?text=Hi!%20I%20want%20to%20book%20a%20'+encodeURIComponent(type)+'%20decoration%20in%20Delhi%20NCR','_blank'); }
 
 // Category filter
 let activeCat = 'all';

@@ -10,7 +10,7 @@
         <li><span class="ic">💰</span>No advance payment required</li>
         <li><span class="ic">⭐</span>4.9 stars across 200+ Google reviews</li>
       </ul>
-      <a href="tel:+919999999999" class="btn-ghost" style="font-size:.82rem">
+      <a href="tel:+91{{ $settings->phone ?? '#' }}" class="btn-ghost" style="font-size:.82rem">
         📞 +91 {{ $settings->phone ?? '#' }} →
       </a>
     </div>

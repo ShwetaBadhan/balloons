@@ -79,8 +79,8 @@
 
 <!-- STICKY BAR -->
 <div class="sbar">
-  <a href="tel:+919999999999" class="s-call">📞 Call</a>
-  <a href="https://wa.me/919999999999" target="_blank" class="s-wa">💬 WhatsApp</a>
+  <a href="tel:+91{{ $settings->phone }}" class="s-call">📞 Call</a>
+  <a href="https://wa.me/91{{ $settings->phone }}" target="_blank" class="s-wa">💬 WhatsApp</a>
   <button class="s-bk" onclick="openPop('Quick Book','₹1,999+')">Book Now</button>
 </div>
 
